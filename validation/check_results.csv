@@ -1,0 +1,18 @@
+check,result (source),problems (source),result (cleaned),problems (cleaned),note,data_folder
+Required columns are present,PASS,0,PASS,0,,../synthetic-data-v2/data
+IDs are unique,PASS,0,PASS,0,,../synthetic-data-v2/data
+IDs match across tables,PASS,0,PASS,0,,../synthetic-data-v2/data
+One call-off record per call-off shift,PASS,0,PASS,0,,../synthetic-data-v2/data
+No shifts after a caregiver's exit date,PASS,0,PASS,0,,../synthetic-data-v2/data
+No overlapping completed shifts for one caregiver,PASS,0,PASS,0,,../synthetic-data-v2/data
+Overtime flag matches weekly hours over 40,PASS,0,PASS,0,,../synthetic-data-v2/data
+Distance is stable per caregiver and client pair,PASS,0,PASS,0,,../synthetic-data-v2/data
+No caregiver on unfilled shifts,PASS,0,PASS,0,,../synthetic-data-v2/data
+Extra: no shifts before hire or client start,PASS,0,PASS,0,,../synthetic-data-v2/data
+Extra: no overlaps by actual clock times,PASS,0,PASS,0,,../synthetic-data-v2/data
+Extra: scheduled end matches start plus hours,PASS,0,PASS,0,,../synthetic-data-v2/data
+Extra: clock times match delivered hours,PASS,0,PASS,0,,../synthetic-data-v2/data
+Extra: statuses and exit dates agree,PASS,0,PASS,0,,../synthetic-data-v2/data
+"Extra: posted, filled and start times are in order",PASS,0,PASS,0,,../synthetic-data-v2/data
+Extra: replacement flag matches replacement shifts,PASS,0,PASS,0,,../synthetic-data-v2/data
+Extra: replacements match the called-off shift,PASS,0,PASS,0,,../synthetic-data-v2/data

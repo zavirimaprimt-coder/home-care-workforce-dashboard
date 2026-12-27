@@ -1,0 +1,5 @@
+pattern,rate,group,group_n,group_rate,other,other_n,other_rate,p_value,result,data_folder
+Long distance and call-offs,Call-off rate,Over 20 miles,3295,0.14203338391502277,20 miles or less,11355,0.06675473359753413,1.138590188939881e-38,Shown,../synthetic-data-v2/data
+Low hours and turnover,Caregivers who left,Under 20 h/week,66,0.3939393939393939,20+ h/week,53,0.3584905660377358,0.41904981039740286,Not shown,../synthetic-data-v2/data
+Overtime and turnover,Caregivers who left,Frequent overtime,15,0.6666666666666666,Little or none,104,0.33653846153846156,0.01573821373238739,Shown,../synthetic-data-v2/data
+Weekends and unfilled shifts,Unfilled rate,Weekend,4748,0.09561920808761584,Weekday,10500,0.02942857142857143,7.67785567832342e-62,Shown,../synthetic-data-v2/data

@@ -1,0 +1,6 @@
+band_order,tenure_band_days,exits,caregiver_months,exits_per_100_months
+1,0-29,2,40.9,4.9
+2,30-59,9,39.3,22.9
+3,60-89,6,34.4,17.4
+4,90-179,6,104.2,5.8
+5,180+,23,702.2,3.3

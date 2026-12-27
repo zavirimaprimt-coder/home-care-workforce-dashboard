@@ -1,0 +1,201 @@
+client_id,start_date,status,city,zip,care_level,authorized_hours_week
+CL001,2026-09-17,active,Garland,75040,high,12
+CL002,2025-07-17,active,Dallas,75252,low,6
+CL003,2025-04-05,active,Plano,75075,low,6
+CL004,2025-12-21,active,Richardson,75080,high,18
+CL005,2025-07-16,active,Garland,75040,medium,6
+CL006,2025-02-14,active,Dallas,75252,low,6
+CL007,2025-05-09,active,Richardson,75080,high,10
+CL008,2025-03-20,active,Garland,75040,medium,10
+CL009,2025-08-17,active,Grand Prairie,75050,low,6
+CL010,2025-03-04,active,Garland,75040,medium,4
+CL011,2025-04-06,active,Irving,75039,low,6
+CL012,2025-10-08,active,Irving,75039,high,16
+CL013,2025-03-22,active,Garland,75040,high,20
+CL014,2025-10-05,active,Dallas,75252,low,4
+CL015,2025-11-13,active,Plano,75075,medium,8
+CL016,2025-06-22,active,Grand Prairie,75050,high,18
+CL017,2025-09-19,active,Grand Prairie,75050,low,8
+CL018,2026-08-19,active,Dallas,75252,low,6
+CL019,2026-02-05,active,Grand Prairie,75050,low,10
+CL020,2026-06-11,active,Grand Prairie,75050,high,18
+CL021,2025-01-11,active,Garland,75040,medium,16
+CL022,2025-08-04,active,Garland,75040,low,6
+CL023,2025-01-05,active,Irving,75039,medium,8
+CL024,2025-12-06,active,Plano,75075,medium,4
+CL025,2025-09-24,active,Plano,75075,low,6
+CL026,2025-09-25,active,Grand Prairie,75050,medium,12
+CL027,2025-05-02,active,Richardson,75080,high,32
+CL028,2025-07-09,active,Garland,75040,low,10
+CL029,2025-10-17,active,Plano,75075,low,8
+CL030,2025-03-21,active,Dallas,75252,medium,10
+CL031,2025-06-08,active,Plano,75075,high,10
+CL032,2025-03-18,active,Richardson,75080,medium,14
+CL033,2025-11-09,active,Grand Prairie,75050,high,8
+CL034,2026-03-17,active,Irving,75039,high,4
+CL035,2025-01-22,active,Dallas,75252,high,12
+CL036,2025-11-05,active,Grand Prairie,75050,low,12
+CL037,2025-11-18,active,Garland,75040,low,8
+CL038,2025-09-30,active,Plano,75075,low,10
+CL039,2025-01-09,active,Irving,75039,high,12
+CL040,2025-05-01,active,Grand Prairie,75050,high,14
+CL041,2025-11-16,active,Plano,75075,low,12
+CL042,2025-11-22,active,Irving,75039,medium,12
+CL043,2025-06-03,active,Dallas,75252,low,4
+CL044,2025-02-03,active,Garland,75040,medium,8
+CL045,2026-08-04,active,Plano,75075,high,16
+CL046,2025-01-20,active,Richardson,75080,medium,12
+CL047,2025-11-12,active,Grand Prairie,75050,high,18
+CL048,2025-10-19,active,Dallas,75252,high,20
+CL049,2025-05-09,active,Richardson,75080,medium,14
+CL050,2025-02-08,active,Plano,75075,low,4
+CL051,2025-05-21,active,Plano,75075,medium,14
+CL052,2025-07-26,active,Richardson,75080,medium,12
+CL053,2025-06-23,active,Irving,75039,medium,16
+CL054,2025-12-04,active,Dallas,75252,low,8
+CL055,2025-04-19,active,Garland,75040,low,8
+CL056,2025-10-24,active,Irving,75039,medium,4
+CL057,2025-04-26,active,Grand Prairie,75050,medium,18
+CL058,2026-03-30,active,Grand Prairie,75050,high,18
+CL059,2025-08-06,active,Dallas,75252,low,4
+CL060,2026-02-17,active,Garland,75040,low,4
+CL061,2025-06-28,active,Grand Prairie,75050,high,14
+CL062,2025-05-27,active,Dallas,75252,high,8
+CL063,2025-09-13,active,Dallas,75252,high,28
+CL064,2026-08-30,active,Grand Prairie,75050,medium,6
+CL065,2025-12-24,active,Dallas,75252,medium,4
+CL066,2025-04-21,active,Irving,75039,high,14
+CL067,2025-06-10,active,Richardson,75080,low,8
+CL068,2025-11-03,active,Irving,75039,high,16
+CL069,2025-04-25,active,Garland,75040,high,20
+CL070,2025-12-05,active,Dallas,75252,low,4
+CL071,2025-09-14,active,Dallas,75252,medium,20
+CL072,2026-02-28,active,Plano,75075,low,6
+CL073,2025-04-13,active,Grand Prairie,75050,low,6
+CL074,2025-10-26,active,Dallas,75252,low,8
+CL075,2025-05-29,active,Grand Prairie,75050,medium,10
+CL076,2026-07-03,active,Plano,75075,medium,4
+CL077,2025-06-15,active,Irving,75039,high,10
+CL078,2025-12-08,active,Grand Prairie,75050,medium,20
+CL079,2025-05-02,active,Irving,75039,high,20
+CL080,2025-03-02,active,Garland,75040,high,16
+CL081,2026-08-15,active,Garland,75040,medium,8
+CL082,2025-12-03,active,Richardson,75080,high,16
+CL083,2025-04-12,active,Plano,75075,medium,4
+CL084,2025-12-14,active,Dallas,75252,low,8
+CL085,2025-11-01,active,Dallas,75252,medium,14
+CL086,2025-05-21,active,Irving,75039,medium,16
+CL087,2026-03-08,active,Dallas,75252,high,24
+CL088,2025-05-21,active,Dallas,75252,high,8
+CL089,2025-03-04,active,Grand Prairie,75050,high,8
+CL090,2025-01-06,active,Plano,75075,high,26
+CL091,2025-02-01,active,Irving,75039,high,22
+CL092,2025-01-25,active,Garland,75040,medium,6
+CL093,2025-11-02,active,Garland,75040,low,6
+CL094,2025-06-27,active,Grand Prairie,75050,low,8
+CL095,2025-04-26,active,Irving,75039,low,10
+CL096,2025-05-23,active,Dallas,75252,low,6
+CL097,2025-04-02,active,Dallas,75252,low,14
+CL098,2025-01-15,active,Grand Prairie,75050,low,6
+CL099,2025-06-09,active,Dallas,75252,medium,6
+CL100,2025-10-30,active,Grand Prairie,75050,high,12
+CL101,2025-09-09,active,Garland,75040,low,6
+CL102,2025-05-08,active,Plano,75075,medium,12
+CL103,2026-01-24,active,Irving,75039,low,10
+CL104,2026-09-06,active,Plano,75075,high,18
+CL105,2025-08-06,active,Dallas,75252,low,8
+CL106,2025-06-10,active,Irving,75039,high,6
+CL107,2025-04-04,active,Irving,75039,high,16
+CL108,2025-12-24,active,Garland,75040,medium,10
+CL109,2025-07-26,active,Garland,75040,high,20
+CL110,2025-09-28,active,Irving,75039,medium,4
+CL111,2025-09-11,active,Richardson,75080,high,20
+CL112,2025-02-11,active,Garland,75040,high,8
+CL113,2025-10-23,active,Richardson,75080,low,8
+CL114,2025-06-17,active,Garland,75040,low,4
+CL115,2025-01-10,active,Grand Prairie,75050,high,20
+CL116,2025-07-23,active,Richardson,75080,high,12
+CL117,2025-09-18,active,Dallas,75252,low,10
+CL118,2025-07-29,active,Grand Prairie,75050,medium,8
+CL119,2025-10-17,active,Grand Prairie,75050,low,6
+CL120,2025-06-03,active,Plano,75075,low,4
+CL121,2025-04-18,active,Garland,75040,low,12
+CL122,2025-10-26,active,Garland,75040,medium,10
+CL123,2025-12-22,active,Garland,75040,low,10
+CL124,2025-08-15,active,Garland,75040,high,26
+CL125,2025-11-03,active,Plano,75075,low,6
+CL126,2025-03-05,active,Plano,75075,high,18
+CL127,2025-04-13,active,Dallas,75252,medium,10
+CL128,2025-08-24,active,Garland,75040,medium,6
+CL129,2025-05-25,active,Richardson,75080,high,26
+CL130,2025-10-07,active,Plano,75075,low,10
+CL131,2025-05-19,active,Dallas,75252,medium,8
+CL132,2025-08-30,active,Dallas,75252,low,14
+CL133,2025-01-28,active,Grand Prairie,75050,high,22
+CL134,2025-12-23,active,Grand Prairie,75050,low,6
+CL135,2025-09-18,active,Dallas,75252,high,8
+CL136,2025-09-30,active,Irving,75039,high,8
+CL137,2025-05-21,active,Richardson,75080,medium,16
+CL138,2025-06-19,active,Dallas,75252,low,8
+CL139,2025-01-20,active,Dallas,75252,medium,14
+CL140,2025-04-01,active,Irving,75039,medium,6
+CL141,2025-09-19,active,Plano,75075,low,8
+CL142,2025-08-06,active,Grand Prairie,75050,high,4
+CL143,2025-06-05,active,Irving,75039,low,10
+CL144,2025-01-13,active,Richardson,75080,low,8
+CL145,2026-04-14,active,Grand Prairie,75050,medium,10
+CL146,2025-02-26,active,Plano,75075,high,14
+CL147,2025-01-30,active,Grand Prairie,75050,low,10
+CL148,2025-03-25,active,Garland,75040,low,6
+CL149,2025-12-21,active,Richardson,75080,medium,16
+CL150,2025-09-22,active,Dallas,75252,medium,16
+CL151,2025-03-30,active,Garland,75040,low,8
+CL152,2025-09-01,active,Grand Prairie,75050,medium,6
+CL153,2025-05-13,active,Garland,75040,high,24
+CL154,2026-07-03,active,Irving,75039,low,6
+CL155,2026-04-12,active,Irving,75039,medium,10
+CL156,2025-01-22,active,Richardson,75080,medium,6
+CL157,2025-03-31,active,Richardson,75080,medium,10
+CL158,2025-12-21,active,Grand Prairie,75050,medium,10
+CL159,2025-05-17,active,Garland,75040,high,18
+CL160,2026-09-20,active,Irving,75039,medium,10
+CL161,2025-01-06,active,Irving,75039,high,14
+CL162,2026-10-15,active,Dallas,75252,medium,12
+CL163,2026-06-09,active,Garland,75040,low,8
+CL164,2025-09-07,active,Irving,75039,high,26
+CL165,2025-03-03,active,Dallas,75252,low,6
+CL166,2025-05-06,active,Dallas,75252,low,8
+CL167,2025-06-22,active,Grand Prairie,75050,low,10
+CL168,2025-06-15,active,Garland,75040,high,6
+CL169,2025-01-17,active,Garland,75040,low,6
+CL170,2025-09-20,active,Plano,75075,high,20
+CL171,2025-01-30,active,Garland,75040,high,10
+CL172,2026-06-27,active,Garland,75040,high,18
+CL173,2025-12-26,active,Dallas,75252,medium,14
+CL174,2025-05-12,active,Irving,75039,low,8
+CL175,2025-06-20,active,Garland,75040,medium,8
+CL176,2026-09-13,active,Irving,75039,low,8
+CL177,2025-07-16,active,Irving,75039,medium,10
+CL178,2025-06-03,active,Irving,75039,high,18
+CL179,2025-08-26,active,Dallas,75252,high,12
+CL180,2025-09-07,active,Dallas,75252,high,10
+CL181,2025-11-02,active,Dallas,75252,low,6
+CL182,2025-08-15,active,Grand Prairie,75050,low,6
+CL183,2025-12-07,active,Dallas,75252,medium,4
+CL184,2025-03-19,active,Dallas,75252,high,22
+CL185,2026-02-28,active,Garland,75040,medium,8
+CL186,2025-10-27,active,Plano,75075,medium,12
+CL187,2025-06-12,active,Plano,75075,high,12
+CL188,2025-03-17,active,Garland,75040,medium,10
+CL189,2025-05-12,active,Richardson,75080,high,8
+CL190,2025-11-01,active,Plano,75075,low,14
+CL191,2025-10-09,active,Garland,75040,medium,10
+CL192,2025-05-17,active,Richardson,75080,medium,4
+CL193,2026-07-12,active,Grand Prairie,75050,medium,12
+CL194,2025-07-16,active,Irving,75039,high,6
+CL195,2025-02-09,active,Grand Prairie,75050,low,8
+CL196,2026-07-02,active,Irving,75039,high,26
+CL197,2025-08-25,active,Grand Prairie,75050,high,22
+CL198,2025-02-04,active,Garland,75040,high,20
+CL199,2025-11-21,active,Irving,75039,high,8
+CL200,2025-12-03,active,Garland,75040,medium,12
